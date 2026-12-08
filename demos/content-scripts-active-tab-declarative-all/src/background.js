@@ -1,6 +1,6 @@
 'use strict';
 
-const baseUrl = 'https://www.example.com/webext-demos/content-scripts-active-tab-declarative';
+const baseUrl = 'https://www.example.com/webext-demos/content-scripts-active-tab-declarative-all';
 
 // trigger initial permission prompt in safari
 fetch(baseUrl);

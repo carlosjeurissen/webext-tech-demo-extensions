@@ -1,0 +1,7 @@
+# content-scripts-active-tab-dynamic-idle
+
+Inconsistency:
+Some browsers inject content scripts directly when granted activeTab, others do not
+
+W3C issue:
+TBD

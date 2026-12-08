@@ -1,6 +1,6 @@
 'use strict';
 
-const baseUrl = 'https://www.example.com/webext-demos/content-scripts-active-tab-dynamic';
+const baseUrl = 'https://www.example.com/webext-demos/content-scripts-active-tab-dynamic-all';
 
 // trigger initial permission prompt in safari
 fetch(baseUrl);
@@ -19,13 +19,13 @@ chrome.scripting.registerContentScripts([{
   js: ['/document-start.js'],
   runAt: 'document_start',
 }, {
-  id: 'idle',
-  matches: [baseUrl],
-  js: ['/document-idle.js'],
-  runAt: 'document_idle',
-}, {
   id: 'end',
   matches: [baseUrl],
   js: ['/document-end.js'],
   runAt: 'document_end',
+}, {
+  id: 'idle',
+  matches: [baseUrl],
+  js: ['/document-idle.js'],
+  runAt: 'document_idle',
 }]);

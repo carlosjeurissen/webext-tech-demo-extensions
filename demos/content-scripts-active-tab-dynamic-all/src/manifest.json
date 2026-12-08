@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
-  "name": "content-scripts-active-tab-dynamic",
-  "description": "content-scripts-active-tab-dynamic",
-  "homepage_url": "https://jeurissen.co/webext-demos/content-scripts-active-tab-dynamic",
+  "name": "content-scripts-active-tab-dynamic-all",
+  "description": "content-scripts-active-tab-dynamic-all",
+  "homepage_url": "https://jeurissen.co/webext-demos/content-scripts-active-tab-dynamic-all",
   "author": "Carlos Jeurissen",
   "version": "0.0.1",
   "icons": {
@@ -21,6 +21,6 @@
     "scripting"
   ],
   "optional_host_permissions": [
-    "https://www.example.com/webext-demos/content-scripts-active-tab-dynamic"
+    "https://www.example.com/webext-demos/content-scripts-active-tab-dynamic-all"
   ]
 }

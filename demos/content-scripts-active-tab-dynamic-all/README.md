@@ -1,4 +1,4 @@
-# content-scripts-active-tab
+# content-scripts-active-tab-dynamic-all
 
 Inconsistency:
 Some browsers inject content scripts directly when granted activeTab, others do not

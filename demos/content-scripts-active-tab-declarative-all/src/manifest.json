@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "content-scripts-active-tab-declarative-all",
+  "description": "content-scripts-active-tab-declarative-all",
+  "homepage_url": "https://jeurissen.co/webext-demos/content-scripts-active-tab-declarative-all",
+  "author": "Carlos Jeurissen",
+  "version": "0.0.1",
+  "icons": {
+    "16": "icon.png",
+    "48": "icon.png"
+  },
+  "background": {
+    "scripts": ["background.js"],
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_area": "navbar"
+  },
+  "permissions": [
+    "activeTab"
+  ],
+  "content_scripts": [{
+    "matches": [ "https://www.example.com/*" ],
+    "js": [ "document-start.js" ],
+    "run_at": "document_start"
+  }, {
+    "matches": [ "https://www.example.com/*" ],
+    "js": [ "document-end.js" ],
+    "run_at": "document_end"
+  }, {
+    "matches": [ "https://www.example.com/*" ],
+    "js": [ "document-idle.js" ],
+    "run_at": "document_idle"
+  }]
+}
